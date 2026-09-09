@@ -1,0 +1,99 @@
+body {
+  background-color: #f7f3e8; /* Colore di base chiaro/crema */
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(
+      circle at 45% 20%,
+      rgba(243, 162, 182, 0.795) 0%,
+      transparent 45%
+    ),
+    /* Rosa acceso al centro-sinistra */
+    radial-gradient(
+        circle at 60% 25%,
+        rgba(245, 134, 60, 0.466) 0%,
+        transparent 40%
+      ),
+    /* Arancione/Pescato al centro-destra */
+    radial-gradient(
+        circle at 75% 75%,
+        rgba(253, 213, 102, 0.623) 0%,
+        transparent 45%
+      ),
+    /* Azzurro sfumato in basso a destra */
+    radial-gradient(
+        circle at 40% 80%,
+        rgba(214, 142, 214, 0.4) 0%,
+        transparent 50%
+      ); /* Lilla/Viola tenue in basso al centro */
+  background-blend-mode: normal;
+}
+
+/* Font */
+
+.Petrona {
+  font-family: "Petrona", serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* colors */
+.green {
+  color: #6d7b67 !important;
+}
+
+.orange {
+  color: #d28f72;
+}
+
+/* Nav */
+.LogoNav {
+  width: 120px;
+  transition: transform 0.2s;
+}
+.LogoNav:hover {
+  transform: scale(1.1);
+}
+
+/* Homepage */
+.img-container {
+  max-width: 500px;
+}
+
+.colorBlock {
+  background-color: #f8b9b8;
+}
+
+.navbarsticker {
+  width: 35px;
+  height: 20px;
+  background-position: center;
+}
+
+.nav-link {
+  font-size: 20px !important;
+}
+
+.a {
+  transition: transform 0.2s;
+}
+a:hover {
+  transform: scale(1.05);
+}
+
+.active {
+  font-weight: bold !important;
+}
+
+/*  */
+.footer-link {
+  text-decoration: none !important;
+  color: #6d7b67;
+  transition: transform 0.2s;
+}
+.footer-link:hover {
+  transform: scale(1.05);
+}
