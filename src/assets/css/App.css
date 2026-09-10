@@ -42,16 +42,18 @@ body {
 
 /* colors */
 .green {
-  color: #6d7b67 !important;
+  color: #61725a !important;
 }
 
 .orange {
-  color: #d28f72;
+  color: #c47e61;
 }
 
 /* Nav */
 .LogoNav {
-  width: 120px;
+  width: auto;
+  height: 100px;
+  object-fit: contain;
   transition: transform 0.2s;
 }
 .LogoNav:hover {
@@ -96,4 +98,92 @@ a:hover {
 }
 .footer-link:hover {
   transform: scale(1.05);
+}
+/* reset */
+.accordion-button:not(.collapsed) {
+  background-color: white !important;
+}
+
+.accordion-button:focus {
+  box-shadow: none !important;
+}
+
+.gapMedia {
+  gap: 3rem;
+}
+@media (max-width: 576px) {
+  .gapMedia {
+    gap: 10px !important;
+  }
+}
+
+/* animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 1. Immagine Principale */
+.img-container img {
+  animation: fadeInScale 0.8s ease-out forwards;
+}
+
+/* 2. Titolo "Benvenuti in .." */
+.container-fluid > .row:first-child h1 {
+  animation: fadeInUp 0.7s ease-out 0.2s forwards;
+  opacity: 0; /* Nasconde l'elemento prima dell'animazione */
+}
+
+/* 3. Scritta "Breve presentazione" (Paragrafo principale) */
+.container-fluid > .row:first-child p {
+  animation: fadeInUp 0.7s ease-out 0.35s forwards;
+  opacity: 0;
+}
+
+/* 4. Blocco "Come Lavoriamo" */
+.colorBlock {
+  animation: fadeInUp 0.8s ease-out 0.5s forwards;
+  opacity: 0;
+}
+
+/* 5. Entrata in sequenza delle 3 colonne di servizi */
+.colorBlock .row > div:nth-child(1) {
+  animation: fadeInUp 0.6s ease-out 0.65s forwards;
+  opacity: 0;
+}
+
+.colorBlock .row > div:nth-child(2) {
+  animation: fadeInUp 0.6s ease-out 0.8s forwards;
+  opacity: 0;
+}
+
+.colorBlock .row > div:nth-child(3) {
+  animation: fadeInUp 0.6s ease-out 0.95s forwards;
+  opacity: 0;
+}
+
+/* Micro-interazione al mouse sulle schede "Come Lavoriamo" */
+.colorBlock .row > div {
+  transition: transform 0.3s ease;
+}
+
+.colorBlock .row > div:hover {
+  transform: translateY(-4px);
 }

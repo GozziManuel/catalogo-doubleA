@@ -2,43 +2,49 @@ import { Link, NavLink, Outlet } from "react-router";
 
 export default function DefaultTemplate() {
   return (
-    <section className=" min-vh-100 position-relative Petrona d-flex flex-column">
-      <nav className="navbar navbar-expand-lg d-flex justify-content-center  serif">
-        <div className="container-fluid fs-3 align-items-start  nav-container row">
-          <div className=" d-flex justify-content-between" id="navbarNav  ">
-            <NavLink className="navbar-brand  fs-3  green " to={"/"}>
-              <img src="logoImage.png " alt="" className="LogoNav" />
-            </NavLink>
-            <ul
-              className="navbar-nav d-flex  row  "
-              style={{ flexDirection: "row" }}
-            >
-              <li className="nav-item col-lg-4 col-sm-6 col-12 text-end">
-                <NavLink
-                  className="nav-link  green"
-                  aria-current="page"
-                  to={"/Ricami"}
-                >
-                  Ricamo a mano
-                </NavLink>
-              </li>
-              <li className="nav-item col-lg-4 col-sm-6 col-12 text-end">
-                <NavLink className="nav-link green" to={"/Stampa"}>
-                  Stampa su stoffa
-                </NavLink>
-              </li>
-              <li className="nav-item col-lg-4 col-sm-12 col-12 text-end">
-                <NavLink className="nav-link green" to={"/Faqs"}>
-                  FAQs
-                </NavLink>
-              </li>
-            </ul>
-          </div>
+    <section className=" min-vh-100 position-relative Petrona d-flex flex-column px-sm-5">
+      <nav className="navbar navbar-expand-lg py-0 serif">
+        <div className="container-fluid px-4 px-md-5 py-3 py-sm-0 d-flex justify-content-between align-items-center">
+          {/* Logo a sinistra */}
+          <NavLink className="navbar-brand fs-3 green m-0 p-0" to={"/"}>
+            <img src="logoImage.png" alt="Logo" className="LogoNav" />
+          </NavLink>
+
+          {/* Link di navigazione affiancati a destra */}
+          <ul className="navbar-nav d-flex flex-column gapMedia flex-sm-row align-items-center  mb-0 ps-0">
+            <li className="nav-item">
+              <NavLink
+                className="nav-link green text-nowrap p-0"
+                to={"/Ricami"}
+              >
+                Ricamo a mano
+              </NavLink>
+            </li>
+            <li className="nav-item">
+              <NavLink
+                className="nav-link green text-nowrap p-0"
+                to={"/Stampa"}
+              >
+                Stampa su stoffa
+              </NavLink>
+            </li>
+            <li className="nav-item">
+              <NavLink className="nav-link green text-nowrap p-0" to={"/Faqs"}>
+                FAQs
+              </NavLink>
+            </li>
+          </ul>
         </div>
       </nav>
       <div className="flex-grow-1 ">
+        <div
+          className="w-100  mb-5 "
+          style={{ height: "1px", backgroundColor: "#d28f72" }}
+        ></div>
+
         <Outlet />
       </div>
+
       <footer className="site-footer mt-auto pt-5 pb-3 orange">
         <div className="container">
           <div className="row g-4">
@@ -77,13 +83,13 @@ export default function DefaultTemplate() {
                 <li className="mb-2 ">
                   <a
                     href="mailto:doubleaproject2024@gmail.com "
-                    className="footer-link"
+                    className="footer-link text-break"
                   >
                     doubleaproject2024@gmail.com
                   </a>
                 </li>
                 <li className="mb-2 d-flex flex-column">
-                  <a href="tel:+390123456789" className="footer-link">
+                  <a href="tel:+390123456789" className="footer-link ">
                     331 9442319 Alessandra
                   </a>
                 </li>
@@ -113,8 +119,11 @@ export default function DefaultTemplate() {
               </ul>
             </div>
           </div>
-
-          <div className="row mt-5 pt-3 border-top border-secondary border-opacity-10">
+          <div
+            className="w-100  mt-5"
+            style={{ height: "1px", backgroundColor: "#d28f72" }}
+          ></div>
+          <div className="row  pt-3  border-secondary border-opacity-10">
             <div className="col text-center">
               <p className="small green mb-0">
                 &copy; 2026 Tutti i diritti riservati.
