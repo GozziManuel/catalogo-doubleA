@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from "react-router";
+import { HashRouter, Route, Routes } from "react-router";
 import "./assets/css/App.css";
 import DefaultTemplate from "./Layout/DefaultTemplate";
 import Homepage from "./pages/Homepage";
@@ -8,7 +8,7 @@ import StampaPage from "./pages/StampaPage";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route element={<DefaultTemplate />}>
           <Route element={<Homepage />} path="/"></Route>
@@ -17,7 +17,7 @@ function App() {
           <Route element={<FaqsPage />} path="/Faqs"></Route>
         </Route>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
