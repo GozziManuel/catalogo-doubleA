@@ -2,19 +2,21 @@ import { Link } from "react-router";
 
 export default function RicamiPage() {
   return (
-    <div className="container Petrona mb-4">
+    <div className="container-fluid Petrona mb-4">
       {/* Intestazione Sezione */}
       <div className="row justify-content-center text-center mb-5">
         <div className="col-12 col-md-8">
-          <h1 className="display-4 Petrona orange mb-3">Ricamo a Mano</h1>
-          <p className="lead green ">Presentazione...</p>
+          <h1 className="display-4 Petrona orange mb-3 animationLate">
+            Ricamo a Mano
+          </h1>
+          <p className="lead green animation">Presentazione...</p>
         </div>
       </div>
 
       {/* Griglia Foto Ricami */}
       <div className="row g-4">
         {/* SLOT 1 */}
-        <div className="col-12 col-md-6 col-lg-4">
+        <div className="col-12 col-md-6 col-lg-4 animationCard">
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
@@ -33,7 +35,7 @@ export default function RicamiPage() {
         </div>
 
         {/* SLOT 2 */}
-        <div className="col-12 col-md-6 col-lg-4">
+        <div className="col-12 col-md-6 col-lg-4 animationCard">
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
@@ -52,7 +54,7 @@ export default function RicamiPage() {
         </div>
 
         {/* SLOT 3 */}
-        <div className="col-12 col-md-6 col-lg-4">
+        <div className="col-12 col-md-6 col-lg-4 animationCard">
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
@@ -71,7 +73,7 @@ export default function RicamiPage() {
         </div>
       </div>
 
-      <div className="container py-5 mt-4">
+      <div className="container-fluid py-5 mt-4">
         {/* Titolo Sezione */}
         <div className="row justify-content-center text-center mb-5">
           <div className="col-12 col-md-8">

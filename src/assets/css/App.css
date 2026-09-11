@@ -140,6 +140,7 @@ a:hover {
   }
 }
 
+/* ***HOMEPAGE */
 /* 1. Immagine Principale */
 .img-container img {
   animation: fadeInScale 0.8s ease-out forwards;
@@ -186,4 +187,79 @@ a:hover {
 
 .colorBlock .row > div:hover {
   transform: translateY(-4px);
+}
+
+/*  */
+
+/* 1. Reset delle posizioni sui link della nav */
+.navbar-nav .nav-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 4px !important; /* Spazio per la linea sottostante */
+  transition: color 0.3s ease;
+}
+
+/* 2. Creazione della linea vuota nascosta sotto ogni link */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #5c6b5e; /* Colore verde salvia (o il colore che preferisci) */
+  transform: scaleX(0); /* Linea invisibile/lunghezza zero di default */
+  transform-origin: bottom right;
+  transition: transform 0.3s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* 3. Effetto Hover: la linea scivola da sinistra a destra quando ci passi sopra */
+.navbar-nav .nav-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* 4. Stato Attivo (.active): la linea rimane visibile per la pagina corrente */
+.navbar-nav .nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* Opzionale: rende il testo della pagina attiva leggermente più marcato */
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+}
+
+/* **RICAMI */
+
+.animation {
+  animation: fadeInUp 0.6s ease-out 0.65s forwards;
+  opacity: 0;
+}
+.animationLate {
+  animation: fadeInUp 0.8s ease-out 0.5s forwards;
+  opacity: 0;
+}
+
+/* Card */
+.animationCard {
+  animation: fadeInScale 1s ease-out forwards;
+}
+
+#carouselExample,
+#carouselExample .carousel-inner,
+#carouselExample .carousel-item {
+  height: 100%;
+}
+
+#carouselExample .carousel-item {
+  overflow: hidden;
+}
+
+#carouselExample .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background-color: rgba(255, 255, 255, 0.2);
 }

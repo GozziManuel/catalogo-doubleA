@@ -10,30 +10,50 @@ export default function DefaultTemplate() {
             <img src="logoImage.png" alt="Logo" className="LogoNav" />
           </NavLink>
 
-          {/* Link di navigazione affiancati a destra */}
-          <ul className="navbar-nav d-flex flex-column gapMedia flex-sm-row align-items-center  mb-0 ps-0">
-            <li className="nav-item">
-              <NavLink
-                className="nav-link green text-nowrap p-0"
-                to={"/Ricami"}
-              >
-                Ricamo a mano
-              </NavLink>
-            </li>
-            <li className="nav-item">
-              <NavLink
-                className="nav-link green text-nowrap p-0"
-                to={"/Stampa"}
-              >
-                Stampa su stoffa
-              </NavLink>
-            </li>
-            <li className="nav-item">
-              <NavLink className="nav-link green text-nowrap p-0" to={"/Faqs"}>
-                FAQs
-              </NavLink>
-            </li>
-          </ul>
+          <button
+            className="navbar-toggler border-0 p-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span className="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            className="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            {/* Link di navigazione affiancati a destra */}
+            <ul className="navbar-nav d-flex flex-column gapMedia flex-sm-row align-items-sm-center align-items-end mb-0 ps-0 justify-content-center">
+              <li className="nav-item">
+                <NavLink
+                  className="nav-link green text-nowrap p-0"
+                  to={"/Ricami"}
+                >
+                  Ricamo a mano
+                </NavLink>
+              </li>
+              <li className="nav-item">
+                <NavLink
+                  className="nav-link green text-nowrap p-0"
+                  to={"/Stampa"}
+                >
+                  Stampa su stoffa
+                </NavLink>
+              </li>
+              <li className="nav-item">
+                <NavLink
+                  className="nav-link green text-nowrap p-0"
+                  to={"/Faqs"}
+                >
+                  FAQs
+                </NavLink>
+              </li>
+            </ul>
+          </div>
         </div>
       </nav>
       <div className="flex-grow-1 ">
@@ -46,9 +66,9 @@ export default function DefaultTemplate() {
       </div>
 
       <footer className="site-footer mt-auto pt-5 pb-3 orange">
-        <div className="container">
+        <div className="container-fluid">
           <div className="row g-4">
-            <div className="col-12 col-md-5">
+            <div className="col-12 col-md-4">
               <h3 className="footer-logo mb-3">Scrivici</h3>
               <p className=" small pe-md-4 green">
                 Creazioni uniche realizzate a mano con cura per i dettagli,
@@ -101,11 +121,11 @@ export default function DefaultTemplate() {
               </ul>
             </div>
 
-            <div className="col-12 col-md-2">
+            <div className="col-12 col-md-3">
               <h5 className="footer-heading mb-3">Seguici</h5>
               <ul className="list-unstyled mb-0">
                 <li className="mb-2">
-                  <a className="footer-link">
+                  <a className="footer-link text-break">
                     {" "}
                     <i className="bi bi-instagram"></i> @doubleaproject2024
                   </a>
