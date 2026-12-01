@@ -1,5 +1,3 @@
-import { Link } from "react-router";
-
 export default function RicamiPage() {
   return (
     <div className="container-fluid Petrona mb-4">
@@ -9,7 +7,6 @@ export default function RicamiPage() {
           <h1 className="display-4 Petrona orange mb-3 animationLate">
             Ricamo a Mano
           </h1>
-          <p className="lead green animation">Presentazione...</p>
         </div>
       </div>
 
@@ -20,7 +17,7 @@ export default function RicamiPage() {
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
-                src="PERCORSO_IMMAGINE_1.jpg"
+                src="/PERCORSO_IMMAGINE_1.jpg"
                 alt="Ricamo a mano 1"
                 className="card-img-top object-fit-cover transition-zoom"
               />
@@ -39,7 +36,7 @@ export default function RicamiPage() {
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
-                src="PERCORSO_IMMAGINE_2.jpg"
+                src="/PERCORSO_IMMAGINE_2.jpg"
                 alt="Ricamo a mano 2"
                 className="card-img-top object-fit-cover transition-zoom"
               />
@@ -58,7 +55,7 @@ export default function RicamiPage() {
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
-                src="PERCORSO_IMMAGINE_3.jpg"
+                src="/PERCORSO_IMMAGINE_3.jpg"
                 alt="Ricamo a mano 3"
                 className="card-img-top object-fit-cover transition-zoom"
               />
@@ -106,10 +103,6 @@ export default function RicamiPage() {
                     <span className="green fw-medium">T-Shirt</span>
                     <span className="h5 serif green mb-0">20 / 25€</span>
                   </div>
-                  <div className="d-flex justify-content-between align-items-center py-2">
-                    <span className="green fw-medium">Felpe</span>
-                    <span className="h5 serif green mb-0">35€</span>
-                  </div>
                 </div>
               </div>
             </div>
@@ -147,32 +140,6 @@ export default function RicamiPage() {
                   <div className="d-flex justify-content-between small py-1 green">
                     <span>Fiore uncinetto</span>
                     <span>+2,50€</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* CARD 3: Set Asilo */}
-          <div className="col-12 col-md-6 col-lg-4">
-            <div
-              className="card h-100 border-0 p-4 rounded-4 shadow-sm"
-              style={{ backgroundColor: "rgba(247, 243, 232, 0.7)" }}
-            >
-              <div className="card-body d-flex flex-column text-center">
-                <h3 className="h4 serif green mb-2">Set Asilo</h3>
-                <p className="small text-muted mb-4">
-                  Con ricamo punto croce, disponibile in diverse varianti
-                </p>
-
-                <div className="my-auto">
-                  <div className="d-flex justify-content-between align-items-center py-2 border-bottom border-secondary border-opacity-10">
-                    <span className="green fw-medium">Kit Completo</span>
-                    <span className="h5 serif green mb-0">30€</span>
-                  </div>
-                  <div className="d-flex justify-content-between align-items-center py-2">
-                    <span className="green fw-medium">Solo Sacca</span>
-                    <span className="h5 serif green mb-0">15€</span>
                   </div>
                 </div>
               </div>

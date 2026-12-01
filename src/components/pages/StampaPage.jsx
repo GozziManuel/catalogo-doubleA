@@ -5,7 +5,6 @@ export default function StampaPage() {
       <div className="row justify-content-center text-center mb-5">
         <div className="col-12 col-md-8">
           <h1 className="display-4 serif orange mb-3">Stampa su Stoffa</h1>
-          <p className="lead green ">Presentazione...</p>
         </div>
       </div>
 
@@ -20,7 +19,7 @@ export default function StampaPage() {
           >
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
-                src="PERCORSO_STAMPA_1.jpg"
+                src="/PERCORSO_STAMPA_1.jpg"
                 alt="Stampa su stoffa 1"
                 className="card-img-top object-fit-cover transition-zoom"
               />
@@ -47,35 +46,28 @@ export default function StampaPage() {
                 data-bs-ride="carousel"
               >
                 <div className="carousel-inner h-100">
-                  {/* Foto1 */}
                   <div className="carousel-item active h-100">
                     <img
-                      src="stampa1.jpeg"
+                      src="/stampa1.jpeg"
                       className="d-block w-100 h-100 rounded"
                       alt="Esempio stampa 1"
                     />
                   </div>
-
-                  {/* Foto2 */}
                   <div className="carousel-item h-100">
                     <img
-                      src="stampa2.jpeg"
+                      src="/stampa2.jpeg"
                       className="d-block w-100 h-100 rounded"
                       alt="Esempio stampa 2"
                     />
                   </div>
-
-                  {/* Foto 3 */}
                   <div className="carousel-item h-100">
                     <img
-                      src="stampa3.jpeg"
+                      src="/stampa3.jpeg"
                       className="d-block w-100 h-100 rounded"
                       alt="Esempio stampa 3"
                     />
                   </div>
                 </div>
-
-                {/* logic Carousel bootstrap */}
                 <button
                   className="carousel-control-prev"
                   type="button"
@@ -119,7 +111,7 @@ export default function StampaPage() {
           >
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
-                src="stampamaglia1.jpeg"
+                src="/stampamaglia1.jpeg"
                 alt="Stampa su stoffa 3"
                 className="card-img-top transition-zoom rounded w-100 h-100"
                 style={{ objectFit: "contain", objectPosition: "center" }}

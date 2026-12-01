@@ -1,0 +1,67 @@
+/* Nav */
+.LogoNav {
+  width: auto;
+  height: 100px;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+.LogoNav:hover {
+  transform: scale(1.1);
+}
+
+.colorBlock {
+  background-color: #f8b9b8;
+}
+
+.navbarsticker {
+  width: 35px;
+  height: 20px;
+  background-position: center;
+}
+
+.nav-link {
+  font-size: 20px !important;
+}
+
+/*  */
+
+/*  */
+
+/* 1. Reset delle posizioni sui link della nav */
+.navbar-nav .nav-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 4px !important; /* Spazio per la linea sottostante */
+  transition: color 0.3s ease;
+}
+
+/* 2. Creazione della linea vuota nascosta sotto ogni link */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #5c6b5e; /* Colore verde salvia (o il colore che preferisci) */
+  transform: scaleX(0); /* Linea invisibile/lunghezza zero di default */
+  transform-origin: bottom right;
+  transition: transform 0.3s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* 3. Effetto Hover: la linea scivola da sinistra a destra quando ci passi sopra */
+.navbar-nav .nav-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* 4. Stato Attivo (.active): la linea rimane visibile per la pagina corrente */
+.navbar-nav .nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* Opzionale: rende il testo della pagina attiva leggermente più marcato */
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+}
