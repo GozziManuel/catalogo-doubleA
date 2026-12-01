@@ -4,14 +4,22 @@ function Homepage() {
       <div className="mb-5 row ">
         <div className="img-container d-flex justify-content-center justify-content-lg-end col-md-12 col-12 col-lg-5">
           <img
-            className="homepage-logo mb-3"
+            className="homepage-logo mb-3 Slide-in-Right"
             src="/logoImage.png"
             alt="Logo Double A"
           />
         </div>
         <div className="col-md-12 col-lg-7 col-12">
-          <h1 className="fw-bold green">Benvenuti in DoubleA</h1>
-          <div className="home-intro-copy">
+          <h1
+            className="fw-bold green Slide-in-left"
+            style={{ animationDelay: "0.2s" }}
+          >
+            Benvenuti in DoubleA
+          </h1>
+          <div
+            className="home-intro-copy Slide-in-left"
+            style={{ animationDelay: "0.4s" }}
+          >
             <p>
               Offriamo un servizio di personalizzazione artigianale pensato per
               chi desidera prodotti unici, realizzati con cura e attenzione in
@@ -43,26 +51,46 @@ function Homepage() {
         style={{ marginTop: "60px", borderRadius: "10px" }}
       >
         <div>
-          <h4 className="green mt-4">Come Lavoriamo</h4>
+          <h4
+            className="green mt-4 Slide-in-bottom"
+            style={{ animationDelay: "0.5s" }}
+          >
+            Come Lavoriamo
+          </h4>
         </div>
         <div className="row g-3 p-3">
           <div className="col-lg-4 col-md-6 col-12 col-sm-6">
-            <h5 className="fw-bold orange">🎨 Grafica originale</h5>
-            <p>
+            <h5
+              className="fw-bold orange Slide-in-Right"
+              style={{ animationDelay: "0.7s" }}
+            >
+              🎨 Grafica originale
+            </h5>
+            <p className=" Slide-in-Right" style={{ animationDelay: "0.6s" }}>
               Progettiamo internamente ogni grafica, ascoltando le tue idee e
               trasformandole in qualcosa di concreto.
             </p>
           </div>
           <div className="col-lg-4 col-md-6 col-12 col-sm-6">
-            <h5 className="fw-bold orange">🔥 Stampa a caldo</h5>
-            <p>
+            <h5
+              className="fw-bold orange Slide-in-bottom"
+              style={{ animationDelay: "0.7s" }}
+            >
+              🔥 Stampa a caldo
+            </h5>
+            <p className=" Slide-in-bottom" style={{ animationDelay: "0.8s" }}>
               Utilizziamo la pressa a caldo per dare vita alle tue idee su
               stoffa.
             </p>
           </div>
           <div className="col-lg-4 col-md-12 col-12 col-sm-12">
-            <h5 className="fw-bold orange">🧵 Ricamo a mano su richiesta</h5>
-            <p>
+            <h5
+              className="fw-bold orange Slide-in-left"
+              style={{ animationDelay: "0.9s" }}
+            >
+              🧵 Ricamo a mano su richiesta
+            </h5>
+            <p className=" Slide-in-left" style={{ animationDelay: "1s" }}>
               Ricamo a mano su richiesta Per chi desidera un tocco ancora più
               artigianale, realizziamo ricami a mano per le collezioni dei tuoi
               eventi speciali.

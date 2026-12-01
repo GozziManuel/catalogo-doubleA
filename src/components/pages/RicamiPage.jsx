@@ -4,7 +4,7 @@ export default function RicamiPage() {
       {/* Intestazione Sezione */}
       <div className="row justify-content-center text-center mb-5">
         <div className="col-12 col-md-8">
-          <h1 className="display-4 Petrona orange mb-3 animationLate">
+          <h1 className="display-4 Petrona orange mb-3 Slide-in-bottom">
             Ricamo a Mano
           </h1>
         </div>
@@ -13,7 +13,10 @@ export default function RicamiPage() {
       {/* Griglia Foto Ricami */}
       <div className="row g-4">
         {/* SLOT 1 */}
-        <div className="col-12 col-md-6 col-lg-4 animationCard">
+        <div
+          className="col-12 col-md-6 col-lg-4 Slide-in-bottom"
+          style={{ animationDelay: "0.2s" }}
+        >
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
@@ -24,7 +27,7 @@ export default function RicamiPage() {
             </div>
             <div className="card-body px-1 pt-3 pb-0">
               <h3 className="h5 serif green mb-1">Titolo Ricamo 1</h3>
-              <p className="small green opacity-75">
+              <p className="small green">
                 Breve descrizione del lavoro svolto.
               </p>
             </div>
@@ -32,7 +35,10 @@ export default function RicamiPage() {
         </div>
 
         {/* SLOT 2 */}
-        <div className="col-12 col-md-6 col-lg-4 animationCard">
+        <div
+          className="col-12 col-md-6 col-lg-4 Slide-in-bottom"
+          style={{ animationDelay: "0.4s" }}
+        >
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
@@ -43,7 +49,7 @@ export default function RicamiPage() {
             </div>
             <div className="card-body px-1 pt-3 pb-0">
               <h3 className="h5 serif green mb-1">Titolo Ricamo 2</h3>
-              <p className="small green opacity-75">
+              <p className="small green">
                 Breve descrizione del lavoro svolto.
               </p>
             </div>
@@ -51,7 +57,10 @@ export default function RicamiPage() {
         </div>
 
         {/* SLOT 3 */}
-        <div className="col-12 col-md-6 col-lg-4 animationCard">
+        <div
+          className="col-12 col-md-6 col-lg-4 Slide-in-bottom"
+          style={{ animationDelay: "0.6s" }}
+        >
           <div className="card h-100 border-0 bg-transparent shadow-sm hover-card">
             <div className="ratio ratio-1x1 overflow-hidden rounded-4">
               <img
@@ -62,7 +71,7 @@ export default function RicamiPage() {
             </div>
             <div className="card-body px-1 pt-3 pb-0">
               <h3 className="h5 serif green mb-1">Titolo Ricamo 3</h3>
-              <p className="small green opacity-75">
+              <p className="small green ">
                 Breve descrizione del lavoro svolto.
               </p>
             </div>
@@ -74,10 +83,16 @@ export default function RicamiPage() {
         {/* Titolo Sezione */}
         <div className="row justify-content-center text-center mb-5">
           <div className="col-12 col-md-8">
-            <h2 className="display-5 serif green mb-2">
+            <h2
+              className="display-5 serif green mb-2 Slide-in-bottom"
+              style={{ animationDelay: "0.8s" }}
+            >
               Listino Prezzi Ricami
             </h2>
-            <p className="green opacity-75">
+            <p
+              className="green  Slide-in-bottom"
+              style={{ animationDelay: "1s" }}
+            >
               Tutti i dettagli e le opzioni di personalizzazione per le nostre
               lavorazioni a mano.
             </p>
@@ -126,7 +141,7 @@ export default function RicamiPage() {
                 </div>
 
                 <div className="mt-auto pt-3 border-top border-secondary border-opacity-10 text-start">
-                  <span className="d-block small fw-bold text-uppercase green mb-2 opacity-75">
+                  <span className="d-block small fw-bold text-uppercase green mb-2 ">
                     Extra & Personalizzazioni:
                   </span>
                   <div className="d-flex justify-content-between small py-1 green">
