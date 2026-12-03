@@ -74,12 +74,24 @@ function NascitaPage() {
             </div>
           );
         })}
-        <div
-          className="w-100  mt-5"
-          style={{ height: "1px", backgroundColor: "#d28f72" }}
-        ></div>
         {/* Griglia Card Prezzi */}
-        <div className="row g-4 justify-content-center" id="Prezzi">
+        <div
+          className="row g-4 justify-content-center "
+          id="Prezzi"
+          style={{ marginTop: "100px" }}
+        >
+          {/* Titolo Sezione */}
+          <div className="row justify-content-center text-center mb-3">
+            <div className="col-12 col-md-8">
+              <h2 className="display-5 serif green mb-2">
+                Listino Prezzi Stampe
+              </h2>
+              <p className="green opacity-75">
+                Tutti i dettagli e le opzioni di personalizzazione per le nostre
+                stampe.
+              </p>
+            </div>
+          </div>
           {/* CARD 1: Full pack */}
           <div className="col-12 col-md-6 col-lg-4">
             <div

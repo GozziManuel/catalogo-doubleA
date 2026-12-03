@@ -1,127 +1,144 @@
+import Carousel from "../Carousel";
+
 export default function StampaPage() {
+  //
+  const ArticleStampa = [
+    {
+      obj: "T-shirt",
+      img: "/T-shirt.jpeg",
+    },
+    {
+      obj: "Zainetti",
+      img: "/Zainetto.png",
+    },
+  ];
+
+  //
+  const Prices = [
+    {
+      title: "Abbigliamento",
+      obj: "T-shirt",
+      price: "15",
+      addon: "Possibilità di stampa sia fronte che retro",
+      addon2: "Disponibili in diverse varianti",
+    },
+    {
+      title: "Sacche o Borse",
+      obj: "Sacche di tela o borse",
+      price: "10 / 15",
+      obj1: "Sacchettini di tela",
+      price1: "4",
+      addon: "Personalizzabili con nomi e disegni",
+    },
+    {
+      title: "Zaini",
+      obj: "Zainetti",
+      price: "25",
+      addon: "Personalizzabili con nomi e disegni",
+    },
+  ];
   return (
     <div className="container-fluid ">
       {/* Intestazione Sezione */}
       <div className="row justify-content-center text-center mb-5">
-        <div className="col-12 col-md-8">
+        <div className="col-12 col-md-8 Slide-in-bottom">
           <h1 className="display-4 serif orange mb-3">Stampa su Stoffa</h1>
         </div>
       </div>
 
       {/* Griglia Foto Stampe (3 Slot Vuoti) */}
       <div className="row g-4 mb-5 justify-content-center">
-        <h4 className="text-center green Petrona pb-2">Alcuni Esempi</h4>
-        {/* SLOT 1 */}
-        <div className="col-12 col-md-6 col-lg-4">
-          <div
-            className="card border-0 bg-transparent shadow-sm hover-card"
-            style={{ height: "80%" }}
-          >
-            <div className="ratio ratio-1x1 overflow-hidden rounded-4">
-              <img
-                src="/PERCORSO_STAMPA_1.jpg"
-                alt="Stampa su stoffa 1"
-                className="card-img-top object-fit-cover transition-zoom"
-              />
-            </div>
-            <div className="card-body px-1 pt-3 pb-0">
-              <h3 className="h5 serif green mb-1">Titolo Stampa 1</h3>
-              <p className="small green opacity-75">
-                Descrizione del prodotto o del tipo di stampa.
-              </p>
-            </div>
-          </div>
-        </div>
+        <h4
+          className="text-center green Petrona pb-2 Slide-in-bottom"
+          style={{ animationDelay: "0.4s" }}
+        >
+          Alcuni Esempi
+        </h4>
 
-        {/* SLOT 2 */}
-        <div className="col-12 col-md-6 col-lg-4">
-          <div
-            className="card border-0 bg-transparent shadow-sm hover-card"
-            style={{ height: "80%" }}
-          >
-            <div className="ratio ratio-1x1 overflow-hidden rounded-4">
-              <div
-                id="carouselExample"
-                className="carousel slide h-100"
-                data-bs-ride="carousel"
-              >
-                <div className="carousel-inner h-100">
-                  <div className="carousel-item active h-100">
+        {/* Card Array */}
+        {ArticleStampa.map((obj, id) => {
+          return (
+            <div
+              className="col-12 col-md-6 col-lg-4 Slide-in-bottom"
+              style={{ animationDelay: `${0.6 + id * 0.2}s` }}
+              key={id}
+            >
+              <div className="product-card h-100 d-flex flex-column rounded-4 overflow-hidden">
+                <div className="product-card__media position-relative">
+                  <span className="product-card__badge position-absolute top-0 start-0 m-3 rounded-pill px-3 py-1 text-uppercase fw-semibold">
+                    Personalizzabile
+                  </span>
+
+                  <div className="product-card__img-wrap ratio ratio-1x1">
                     <img
-                      src="/stampa1.jpeg"
-                      className="d-block w-100 h-100 rounded"
-                      alt="Esempio stampa 1"
-                    />
-                  </div>
-                  <div className="carousel-item h-100">
-                    <img
-                      src="/stampa2.jpeg"
-                      className="d-block w-100 h-100 rounded"
-                      alt="Esempio stampa 2"
-                    />
-                  </div>
-                  <div className="carousel-item h-100">
-                    <img
-                      src="/stampa3.jpeg"
-                      className="d-block w-100 h-100 rounded"
-                      alt="Esempio stampa 3"
+                      src={obj.img}
+                      alt="Borsa personalizzabile"
+                      className="product-card__img w-100 h-100 object-fit-cover"
                     />
                   </div>
                 </div>
-                <button
-                  className="carousel-control-prev"
-                  type="button"
-                  data-bs-target="#carouselExample"
-                  data-bs-slide="prev"
-                >
-                  <span
-                    className="carousel-control-prev-icon"
-                    aria-hidden="true"
-                  ></span>
-                  <span className="visually-hidden">Previous</span>
-                </button>
-                <button
-                  className="carousel-control-next"
-                  type="button"
-                  data-bs-target="#carouselExample"
-                  data-bs-slide="next"
-                >
-                  <span
-                    className="carousel-control-next-icon"
-                    aria-hidden="true"
-                  ></span>
-                  <span className="visually-hidden">Next</span>
-                </button>
+
+                <div className="p-4 d-flex flex-column justify-content-between flex-grow-1">
+                  <div>
+                    <h3 className="h5 serif green mb-2 fw-semibold">
+                      {obj.obj}
+                    </h3>
+                  </div>
+
+                  <a
+                    className="product-card__footer d-flex align-items-center justify-content-between pt-2 text-decoration-none"
+                    href="#Prezzi"
+                  >
+                    <span className="small fw-medium text-dark">
+                      Scopri i prezzi
+                    </span>
+                    <span
+                      className="product-card__arrow green"
+                      aria-hidden="true"
+                    >
+                      →
+                    </span>
+                  </a>
+                </div>
               </div>
             </div>
-            <div className="card-body px-1 pt-3 pb-0">
-              <h3 className="h5 serif green mb-1">Titolo Stampa 2</h3>
-              <p className="small green opacity-75">
-                Descrizione del prodotto o del tipo di stampa.
-              </p>
-            </div>
-          </div>
-        </div>
+          );
+        })}
 
         {/* SLOT 3 */}
-        <div className="col-12 col-md-6 col-lg-4">
-          <div
-            className="card border-0 bg-transparent shadow-sm hover-card"
-            style={{ height: "80%" }}
-          >
-            <div className="ratio ratio-1x1 overflow-hidden rounded-4">
-              <img
-                src="/stampamaglia1.jpeg"
-                alt="Stampa su stoffa 3"
-                className="card-img-top transition-zoom rounded w-100 h-100"
-                style={{ objectFit: "contain", objectPosition: "center" }}
-              />
+        <div
+          className="col-12 col-md-6 col-lg-4 Slide-in-bottom"
+          style={{ animationDelay: "1s" }}
+        >
+          <div className="product-card h-100 d-flex flex-column rounded-4 overflow-hidden">
+            <div className="product-card__media position-relative">
+              <span className="product-card__badge position-absolute top-0 start-0 m-3 rounded-pill px-3 py-1 text-uppercase fw-semibold">
+                Personalizzabile
+              </span>
+
+              <div className="product-card__img-wrap ratio ratio-1x1">
+                <Carousel />
+              </div>
             </div>
-            <div className="card-body px-1 pt-3 pb-0">
-              <h3 className="h5 serif green mb-1">Titolo Stampa 3</h3>
-              <p className="small green opacity-75">
-                Descrizione del prodotto o del tipo di stampa.
-              </p>
+
+            <div className="p-4 d-flex flex-column justify-content-between flex-grow-1">
+              <div>
+                <h3 className="h5 serif green mb-2 fw-semibold">
+                  Sacche o Borse
+                </h3>
+              </div>
+
+              <a
+                className="product-card__footer d-flex align-items-center justify-content-between pt-2 text-decoration-none"
+                href="#Prezzi"
+              >
+                <span className="small fw-medium text-dark">
+                  Scopri i prezzi
+                </span>
+                <span className="product-card__arrow green" aria-hidden="true">
+                  →
+                </span>
+              </a>
             </div>
           </div>
         </div>
@@ -142,85 +159,47 @@ export default function StampaPage() {
         </div>
 
         {/* Griglia Card Prezzi */}
-        <div className="row g-4 justify-content-center">
-          {/* CARD 1: Abbigliamento */}
-          <div className="col-12 col-md-6 col-lg-4">
-            <div
-              className="card h-100 border-0 p-4 rounded-4 shadow-sm"
-              style={{ backgroundColor: "rgba(247, 243, 232, 0.7)" }}
-            >
-              <div className="card-body d-flex flex-column text-center">
-                <h3 className="h4 serif green mb-3">Abbigliamento</h3>
-                <p className="small text-muted ">
-                  Possibilità di stampa sia fronte che retro
-                </p>
-                <p className="small text-muted mb-4">
-                  Disponibili in diverse varianti
-                </p>
+        <div className="row g-4 justify-content-center" id="Prezzi">
+          {Prices.map((el, id) => {
+            return (
+              <div className="col-12 col-md-6 col-lg-4" key={id}>
+                <div
+                  className="card h-100 border-0 p-4 rounded-4 shadow-sm"
+                  style={{ backgroundColor: "rgba(247, 243, 232, 0.7)" }}
+                >
+                  <div className="card-body d-flex flex-column text-center">
+                    {/* Title */}
+                    <h3 className="h4 serif green mb-3">{el.title}</h3>
 
-                <div className="my-auto">
-                  <div className="d-flex justify-content-between align-items-center py-2 border-bottom border-secondary border-opacity-10">
-                    <span className="green fw-medium">T-Shirt</span>
-                    <span className="h5 serif green mb-0">15 &euro;</span>
-                  </div>
-                  <div className="d-flex justify-content-between align-items-center py-2">
-                    <span className="green fw-medium">Felpe</span>
-                    <span className="h5 serif green mb-0">30 &euro;</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+                    {/* addon 1 */}
+                    <p className="small text-muted ">{el.addon}</p>
 
-          {/* CARD 2: Tela */}
-          <div className="col-12 col-md-6 col-lg-4">
-            <div
-              className="card h-100 border-0 p-4 rounded-4 shadow-sm"
-              style={{ backgroundColor: "rgba(247, 243, 232, 0.7)" }}
-            >
-              <div className="card-body d-flex flex-column text-center">
-                <h3 className="h4 serif green mb-2">Sacche o Borse</h3>
-                <p className="small text-muted mb-4">
-                  Personalizzabili con nomi e disegni
-                </p>
-
-                <div className="my-auto">
-                  <div className="d-flex justify-content-between align-items-center py-2 border-bottom border-secondary border-opacity-10">
-                    <span className="green fw-medium">
-                      Sacche di tela o borse
-                    </span>
-                    <span className="h5 serif green mb-0">10 / 15 &euro;</span>
-                  </div>
-                  <div className="d-flex justify-content-between align-items-center py-2">
-                    <span className="green fw-medium">Sacchettini di tela</span>
-                    <span className="h5 serif green mb-0">4 &euro;</span>
+                    {/* addon 2 */}
+                    <p className="small text-muted mb-4">{el.addon2}</p>
+                    <div className="my-auto">
+                      <div
+                        className={`d-flex justify-content-between align-items-center py-2 border-top border-secondary border-opacity-10`}
+                      >
+                        {/* Prices */}
+                        <span className="green fw-medium">{el.obj}</span>
+                        <span className="h5 serif green mb-0">
+                          {el.price} &euro;
+                        </span>
+                      </div>
+                      {el.obj1 && (
+                        <div className="d-flex justify-content-between align-items-center py-2">
+                          <span className="green fw-medium">{el.obj1}</span>
+                          <span className="h5 serif green mb-0">
+                            {el.price1}
+                          </span>
+                        </div>
+                      )}
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-
-          {/* CARD 3: Set Asilo */}
-          <div className="col-12 col-md-6 col-lg-4">
-            <div
-              className="card h-100 border-0 p-4 rounded-4 shadow-sm"
-              style={{ backgroundColor: "rgba(247, 243, 232, 0.7)" }}
-            >
-              <div className="card-body d-flex flex-column text-center">
-                <h3 className="h4 serif green mb-2">Zaini</h3>
-                <p className="small text-muted mb-4">
-                  personalizzabili con nomi e disegni
-                </p>
-
-                <div className="my-auto">
-                  <div className="d-flex justify-content-between align-items-center py-2 border-bottom border-secondary border-opacity-10">
-                    <span className="green fw-medium">Zainetti</span>
-                    <span className="h5 serif green mb-0">20 / 25 &euro;</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+            );
+          })}
         </div>
       </div>
     </div>

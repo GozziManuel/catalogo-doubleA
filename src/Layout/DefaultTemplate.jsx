@@ -97,36 +97,18 @@ export default function DefaultTemplate({ children }) {
       <footer className="site-footer mt-auto pt-5 pb-3 orange">
         <div className="container-fluid">
           <div className="row g-4">
-            <div className="col-12 col-md-4">
+            <div className="col-12 col-md-6">
               <h3 className="footer-logo mb-3">Scrivici</h3>
               <p className=" small pe-md-4 green">
                 Creazioni uniche realizzate a mano con cura per i dettagli,
                 dalla stampa su tessuto alla grafica personalizzata.
               </p>
+              <button>
+                Scrivici! <i className="bi bi-arrow-right"></i>
+              </button>
             </div>
 
-            <div className="col-6 col-md-2">
-              <h5 className="footer-heading mb-3">Servizi</h5>
-              <ul className="list-unstyled mb-0">
-                <li className="mb-2">
-                  <Link className="footer-link" href="/stampa">
-                    Stampa tessuto
-                  </Link>
-                </li>
-                <li className="mb-2">
-                  <Link className="footer-link" href="/ricami">
-                    Ricamo a mano
-                  </Link>
-                </li>
-                <li className="mb-2">
-                  <Link className="footer-link" href="/faqs">
-                    Faqs
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div className="col-6 col-md-3 verde">
+            <div className="col-12 col-sm-6 col-md-3 verde">
               <h5 className="footer-heading mb-3">Contatti</h5>
               <ul className="list-unstyled mb-0  small ">
                 <li className="mb-2 d-flex flex-column">
@@ -138,19 +120,15 @@ export default function DefaultTemplate({ children }) {
                   </a>
                 </li>
                 <li className="mb-2 d-flex flex-column">
-                  <a href="tel:+390123456789" className="footer-link ">
-                    331 9442319 Alessandra
-                  </a>
+                  <p className="footer-link mb-0">331 9442319 Alessandra</p>
                 </li>
                 <li className="d-flex flex-column">
-                  <a href="tel:+390123456789" className="footer-link ">
-                    347 5894953 Angela
-                  </a>
+                  <p className="footer-link mb-0 ">347 5894953 Angela</p>
                 </li>
               </ul>
             </div>
 
-            <div className="col-12 col-md-3">
+            <div className="col-12 col-sm-6 col-md-3">
               <h5 className="footer-heading mb-3">Seguici</h5>
               <ul className="list-unstyled mb-0">
                 <li className="mb-2">

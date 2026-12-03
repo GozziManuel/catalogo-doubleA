@@ -94,12 +94,25 @@ function MatrimoniPage() {
             </div>
           );
         })}
-        {/* Griglia Card Prezzi */}{" "}
+        {/* Griglia Card Prezzi */}
+
         <div
-          className="w-100  mt-5"
-          style={{ height: "1px", backgroundColor: "#d28f72" }}
-        ></div>
-        <div className="row g-4 justify-content-center mt-5" id="Prezzi">
+          className="row g-4 justify-content-center mt-5"
+          id="Prezzi"
+          style={{ marginTop: "100px" }}
+        >
+          {/* Titolo Sezione */}
+          <div className="row justify-content-center text-center mb-3">
+            <div className="col-12 col-md-8">
+              <h2 className="display-5 serif green mb-2">
+                Listino Prezzi Stampe
+              </h2>
+              <p className="green opacity-75">
+                Tutti i dettagli e le opzioni di personalizzazione per le nostre
+                stampe.
+              </p>
+            </div>
+          </div>
           {Prices.map((el, id) => {
             return (
               <div className="col-12 col-md-6 col-lg-4" key={id}>
