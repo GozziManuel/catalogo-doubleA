@@ -64,7 +64,7 @@ function Homepage() {
               className="fw-bold orange Slide-in-Right"
               style={{ animationDelay: "0.7s" }}
             >
-              🎨 Grafica originale
+              Grafica originale
             </h5>
             <p className=" Slide-in-Right" style={{ animationDelay: "0.6s" }}>
               Progettiamo internamente ogni grafica, ascoltando le tue idee e
@@ -76,7 +76,7 @@ function Homepage() {
               className="fw-bold orange Slide-in-bottom"
               style={{ animationDelay: "0.7s" }}
             >
-              🔥 Stampa a caldo
+              Stampa a caldo
             </h5>
             <p className=" Slide-in-bottom" style={{ animationDelay: "0.8s" }}>
               Utilizziamo la pressa a caldo per dare vita alle tue idee su
@@ -88,7 +88,7 @@ function Homepage() {
               className="fw-bold orange Slide-in-left"
               style={{ animationDelay: "0.9s" }}
             >
-              🧵 Ricamo a mano su richiesta
+              Ricamo a mano su richiesta
             </h5>
             <p className=" Slide-in-left" style={{ animationDelay: "1s" }}>
               Ricamo a mano su richiesta Per chi desidera un tocco ancora più

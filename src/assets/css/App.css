@@ -2,7 +2,7 @@
 @import url(./homepage.css);
 @import url(./navbar.css);
 @import url(./ricami.css);
-
+@import url(./card.css);
 /*  */
 body {
   background-color: #f7f3e8; /* Colore di base chiaro/crema */
@@ -86,7 +86,7 @@ a:hover {
 }
 
 .gapMedia {
-  gap: 3rem;
+  gap: 2rem;
 }
 @media (max-width: 991.98px) {
   .gapMedia {

@@ -8,6 +8,8 @@ const navigationLinks = [
   { href: "/ricami", label: "Ricamo a mano" },
   { href: "/stampa", label: "Stampa su stoffa" },
   { href: "/faqs", label: "FAQs" },
+  { href: "/nascite", label: "Nuove Nascite" },
+  { href: "/matrimoni", label: "Matrimoni" },
 ];
 
 export default function DefaultTemplate({ children }) {
