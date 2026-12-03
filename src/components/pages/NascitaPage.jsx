@@ -1,7 +1,7 @@
 function NascitaPage() {
-  const Article = [
+  const ArticleNascite = [
     { obj: "Body per nuove nascite personalizzabile", img: "/Body.png" },
-    { obj: "Borsa personalizzabile", img: "/Borsa.png" },
+    { obj: "Sacca in Tela personalizzabile", img: "/" },
     { obj: "Guanti antigraffio e Cappellino", img: "/cappellino_guanti.png" },
     { obj: "Sticker - Baby on Board", img: "/Sticker.jpeg" },
   ];
@@ -15,7 +15,7 @@ function NascitaPage() {
             Nuove Nascite
           </h1>
           <p
-            className="lead green Slide-in-bottom"
+            className="lead  Slide-in-bottom"
             style={{ animationDelay: "0.4s" }}
           >
             Include body neonato (manica lunga o corta), cappellino, sacca in
@@ -26,7 +26,7 @@ function NascitaPage() {
       </div>
       {/* Griglia Foto Nuove Nascite */}
       <div className="row g-4">
-        {Article.map((obj, id) => {
+        {ArticleNascite.map((obj, id) => {
           return (
             <div
               className="col-12 col-md-6 col-lg-4 Slide-in-bottom"
@@ -74,7 +74,10 @@ function NascitaPage() {
             </div>
           );
         })}
-
+        <div
+          className="w-100  mt-5"
+          style={{ height: "1px", backgroundColor: "#d28f72" }}
+        ></div>
         {/* Griglia Card Prezzi */}
         <div className="row g-4 justify-content-center" id="Prezzi">
           {/* CARD 1: Full pack */}
@@ -87,23 +90,25 @@ function NascitaPage() {
                 <h3 className="h4 serif green mb-2">Set completo</h3>
 
                 <div className="mb-3">
-                  <span className="display-6 serif green fw-bold">45€</span>
+                  <span className="display-6 serif green fw-bold">
+                    45 &euro;
+                  </span>
                 </div>
 
                 <div className="mt-auto pt-3 border-top border-secondary border-opacity-10 text-start">
                   <span className="d-block small fw-bold text-uppercase green mb-2 ">
                     Include:
                   </span>
-                  <div className="d-flex justify-content-between small py-1 green">
+                  <div className="d-flex justify-content-between small py-1">
                     <span>Cappellino</span>
                   </div>
-                  <div className="d-flex justify-content-between small py-1 green">
+                  <div className="d-flex justify-content-between small py-1 ">
                     <span>Sticker</span>
                   </div>
-                  <div className="d-flex justify-content-between small py-1 green">
-                    <span>Borsa</span>
+                  <div className="d-flex justify-content-between small py-1 ">
+                    <span>Sacca in tela personalizzabile</span>
                   </div>{" "}
-                  <div className="d-flex justify-content-between small py-1 green">
+                  <div className="d-flex justify-content-between small py-1 ">
                     <span>Guanti antigraffio in regalo</span>
                   </div>
                 </div>

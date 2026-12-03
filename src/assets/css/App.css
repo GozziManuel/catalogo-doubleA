@@ -55,13 +55,6 @@ body {
   color: #c47e61;
 }
 
-.a {
-  transition: transform 0.2s;
-}
-a:hover {
-  transform: scale(1.05);
-}
-
 .active {
   font-weight: bold !important;
 }
@@ -69,7 +62,7 @@ a:hover {
 /*  */
 .footer-link {
   text-decoration: none !important;
-  color: #6d7b67;
+  color: #3d5234;
   transition: transform 0.2s;
   display: flex;
 }

@@ -24,6 +24,13 @@ const faqs = [
     answer:
       "Sì, puoi inviarci una fotografia, un disegno o un’idea: valuteremo insieme la fattibilità del ricamo e lo adatteremo allo stile più adatto.",
   },
+  {
+    id: "collapseFour",
+    headingId: "headingFour",
+    question: "Si può stampare su prodotti forniti dal cliente?",
+    answer:
+      "E’ possibile effettuare la stampa su prodotti forniti dal cliente, previa verifica del prodotto per idoneità. In tal caso il prezzo è minore rispetto a quanto riportato nelle pagine precedenti.",
+  },
 ];
 
 export default function FaqsPage() {
@@ -35,7 +42,6 @@ export default function FaqsPage() {
       <div className="row justify-content-center text-center mb-5">
         <div className="col-12 col-md-8">
           <h1 className="display-4 Petrona orange mb-3">Domande Frequenti</h1>
-          <p className="lead green opacity-75">Presentazione...</p>
         </div>
       </div>
 
