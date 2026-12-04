@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 function Homepage() {
   return (
     <section className="container-fluid Petrona mt-4">
@@ -42,6 +44,12 @@ function Homepage() {
               aiutarti a trasformarla in un prodotto personalizzato, fatto a
               mano con cura e passione.
             </p>
+            <Link
+              className="ScriviciButton fw-bold text-uppercase d-block text-center"
+              href={"/scrivici"}
+            >
+              Scrivici
+            </Link>
           </div>
         </div>
       </div>

@@ -17,7 +17,7 @@ export default function DefaultTemplate({ children }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    if (pathname !== "/stampa") {
+    if (pathname !== "/stampa" && pathname !== "/ricami") {
       return undefined;
     }
 
@@ -103,9 +103,10 @@ export default function DefaultTemplate({ children }) {
                 Creazioni uniche realizzate a mano con cura per i dettagli,
                 dalla stampa su tessuto alla grafica personalizzata.
               </p>
-              <button>
-                Scrivici! <i className="bi bi-arrow-right"></i>
-              </button>
+              <Link href={"/scrivici"} className="ScriviciButton">
+                Scrivici!{" "}
+                <i className="bi bi-arrow-right arrowAnimationFooter"></i>
+              </Link>
             </div>
 
             <div className="col-12 col-sm-6 col-md-3 verde">
